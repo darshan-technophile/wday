@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Mom & Dad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* ugfueg glass stuff */
+            --glass-thingy-lol: rgba(255, 255, 255, 0.25);
+            --border-junk: rgba(255, 255, 255, 0.5);
+            --shadow-go-brrr: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+            --txt-blah: #4a4a4a;
+            --purple-stuff: #8e44ad;
+            /* jsbjfj colors idk */
+            --c1-vomit: #ff9a9e;
+            --c2-blegh: #fad0c4;
+            --c3-meh: #a18cd1;
+            --c4-whatever: #fbc2eb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Raleway', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Dynamic Background */
+        .bg-gradient {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* swoosh colors */
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4, #fbc2eb, #a18cd1);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            z-index: -2;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Floating Orbs for Depth */
+        .orb {
+            /* floaty bois */
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: -1;
+            animation: float 10s infinite ease-in-out alternate;
+        }
+
+        .orb-1 {
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.6);
+            top: -50px;
+            left: -50px;
+        }
+
+        .orb-2 {
+            width: 400px;
+            height: 400px;
+            background: rgba(161, 140, 209, 0.4);
+            bottom: -100px;
+            right: -100px;
+            animation-delay: -5s;
+        }
+
+        @keyframes float {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(30px, 50px); }
+        }
+
+        /* Glass Card */
+        .card {
+            /* shiny glass effect ugh */
+            background: var(--glass-thingy-lol);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--border-junk);
+            box-shadow: var(--shadow-go-brrr);
+            border-radius: 20px;
+            padding: 3rem;
+            text-align: center;
+            width: 90%;
+            max-width: 500px;
+            position: relative;
+            transform: translateY(20px);
+            opacity: 0;
+            /* slidey in animation */
+            animation: cardEntrance 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes cardEntrance {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card::before {
+            content: '';
+            /* reflection layer idk why this works */
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 20px;
+            background: linear-gradient(125deg, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0.05) 40%, transparent 100%);
+            pointer-events: none;
+        }
+
+        /* Typography & Content */
+        h1.title {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4rem;
+            color: #5e35b1;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            line-height: 1.2;
+        }
+
+        h2.subtitle {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #4a4a4a;
+            margin-bottom: 2rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .divider {
+            height: 2px;
+            width: 50px;
+            background: rgba(94, 53, 177, 0.5);
+            margin: 0 auto 2rem auto;
+        }
+
+        p.message {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .signature {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #5e35b1;
+        }
+
+        /* Decorative Heart */
+        .heart-icon {
+            /* bump bump */
+            font-size: 2rem;
+            color: #e91e63;
+            margin-bottom: 1rem;
+            display: inline-block;
+            animation: heartbeat 2s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="card">
+        <div class="heart-icon">&#10084;</div>
+        <h1 class="title">Happy Anniversary</h1>
+        <h2 class="subtitle">Mom & Dad</h2>
+        <div class="divider"></div>
+        <p class="message">
+            To the wonderful parents who built the foundation of our lives.
+            Thank you for your endless sacrifices, guidance, and the unwavering love you show us every day.
+            We are forever grateful for everything you do.
+        </p>
+        <p class="signature">With love, Your Son & Daughter</p>
+    </div>
+</body>
+</html>
