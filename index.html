@@ -199,12 +199,24 @@
         <h1 class="title">Happy Anniversary</h1>
         <h2 class="subtitle">Mom & Dad</h2>
         <div class="divider"></div>
-        <p class="message">
-            To the wonderful parents who built the foundation of our lives.
-            Thank you for your endless sacrifices, guidance, and the unwavering love you show us every day.
-            We are forever grateful for everything you do.
-        </p>
+        <p class="message"></p>
         <p class="signature">With love, Your Son & Daughter</p>
     </div>
+    <script>
+        const wishes = [
+            "Mom and Dad, words cannot express how grateful I am for everything you've done for me. Your love is my guiding light. Happy Anniversary!",
+            "Happy Anniversary to the parents who made my childhood magical and my adulthood grounded. Thank you for your endless sacrifices.",
+            "Thank you for showing me what true partnership looks like. I am so proud to be your child. Happy Anniversary!",
+            "Your love for each other has always been my safe haven. Thank you for building such a beautiful family. Happy Anniversary, Mom and Dad!",
+            "I am forever grateful to have parents who love each other as much as you do. Thank you for being my inspiration. Happy Anniversary!",
+            "To the best parents in the world, thank you for your unwavering support and love. You make life beautiful. Happy Anniversary!",
+            "Happy Anniversary! Thank you for teaching me the value of commitment, patience, and unconditional love.",
+            "Watching you two love each other is the greatest lesson of my life. Thank you for everything, Mom and Dad. Happy Anniversary!",
+            "You two are the reason I believe in love. Thank you for being the perfect example and the best parents. Happy Anniversary!",
+            "Happy Anniversary! Thank you for filling our home with joy and our hearts with love. I am so lucky to call you my parents."
+        ];
+
+        document.querySelector('.message').textContent = wishes[Math.floor(Math.random() * wishes.length)];
+    </script>
 </body>
 </html>
